@@ -1,0 +1,213 @@
+{
+  "schema": "logo-construction/1.0",
+  "brand": "会员空间平台",
+  "note": "synthetic demo brand; all names and data are fictional",
+  "generator": "tools/build.py",
+  "unit": {
+    "symbol": "X",
+    "masterUnits": 1000,
+    "definition": "height of the logo mark"
+  },
+  "colorTokens": {
+    "--brand-ink": "#16232E",
+    "--brand-accent": "#0E7A6A",
+    "--paper": "#FFFFFF",
+    "--grid": "#C9D2D8",
+    "--redline": "#B0453A",
+    "--muted": "#6B7780"
+  },
+  "mark": {
+    "width": "1X",
+    "height": "1X",
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "paths": 2
+  },
+  "combo": {
+    "viewBox": [
+      0,
+      0,
+      4010,
+      1070
+    ],
+    "markWidth": "1X",
+    "markHeight": "1X",
+    "zhHeight": "0.42X",
+    "zhGap": "0.35X",
+    "enHeight": "0.24X",
+    "enGap": "0.12X",
+    "totalWidth": "4.01X",
+    "totalHeight": "1.07X",
+    "align": {
+      "zhCenter": "0X",
+      "enLeft": "0X"
+    }
+  },
+  "clearSpace": {
+    "value": "0.5X",
+    "basis": "logo bounding box",
+    "totalWidth": "5.01X"
+  },
+  "minSize": {
+    "print": {
+      "combo": "28 mm",
+      "mark": "10 mm"
+    },
+    "screen": {
+      "combo": "96 px",
+      "mark": "24 px"
+    }
+  },
+  "small": {
+    "16": {
+      "viewBox": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "paths": 1,
+      "inkPercent": 21.9
+    },
+    "24": {
+      "viewBox": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "paths": 2,
+      "inkPercent": 20.8
+    },
+    "32": {
+      "viewBox": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "paths": 4,
+      "inkPercent": 24.8
+    }
+  },
+  "frames": [
+    {
+      "id": "01",
+      "name": "构成网格"
+    },
+    {
+      "id": "02",
+      "name": "安全空间"
+    },
+    {
+      "id": "03",
+      "name": "最小尺寸"
+    }
+  ],
+  "instances": {
+    "page": "spec/page-01-logo-construction.svg",
+    "byFrame": {
+      "01": [
+        "master-combo"
+      ],
+      "02": [
+        "master-combo"
+      ],
+      "03": [
+        "small-16",
+        "small-24",
+        "small-32"
+      ]
+    }
+  },
+  "annotations": [
+    {
+      "value": "1X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.35X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.42X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.24X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.12X",
+      "area": "neutral"
+    },
+    {
+      "value": "4.01X",
+      "area": "neutral"
+    },
+    {
+      "value": "1.07X",
+      "area": "neutral"
+    },
+    {
+      "value": "0X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.5X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.5X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.5X",
+      "area": "neutral"
+    },
+    {
+      "value": "0.5X",
+      "area": "neutral"
+    },
+    {
+      "value": "1X",
+      "area": "neutral"
+    },
+    {
+      "value": "5.01X",
+      "area": "neutral"
+    },
+    {
+      "value": "28 mm",
+      "area": "print"
+    },
+    {
+      "value": "10 mm",
+      "area": "print"
+    },
+    {
+      "value": "96 px",
+      "area": "screen"
+    },
+    {
+      "value": "24 px",
+      "area": "screen"
+    },
+    {
+      "value": "16 px",
+      "area": "screen"
+    },
+    {
+      "value": "24 px",
+      "area": "screen"
+    },
+    {
+      "value": "32 px",
+      "area": "screen"
+    }
+  ]
+}

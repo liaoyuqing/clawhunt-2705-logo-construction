@@ -1,0 +1,302 @@
+{
+  "job": 2705,
+  "passed": true,
+  "checks": 49,
+  "failed": 0,
+  "rows": [
+    {
+      "ac": "AC1",
+      "check": "page 01 has 3 construction frames",
+      "ok": true,
+      "detail": "frames=['01', '02', '03']"
+    },
+    {
+      "ac": "AC1",
+      "check": "frames are grid/clear-space/min-size",
+      "ok": true,
+      "detail": "ids match 01/02/03"
+    },
+    {
+      "ac": "AC1",
+      "check": "frame names use the AC wording",
+      "ok": true,
+      "detail": "构成网格/安全空间/最小尺寸"
+    },
+    {
+      "ac": "AC1",
+      "check": "every frame places real instances (symbol+use)",
+      "ok": true,
+      "detail": "{\"01\": [\"master-combo\"], \"02\": [\"master-combo\"], \"03\": [\"small-16\", \"small-24\", \"small-32\"]}"
+    },
+    {
+      "ac": "AC1",
+      "check": "frame 01/02 use the master lockup, 03 uses 16/24/32",
+      "ok": true,
+      "detail": "instances={\"01\": [\"master-combo\"], \"02\": [\"master-combo\"], \"03\": [\"small-16\", \"small-24\", \"small-32\"]}"
+    },
+    {
+      "ac": "AC1",
+      "check": "geometry.json lists the same three frames",
+      "ok": true,
+      "detail": "schema=logo-construction/1.0"
+    },
+    {
+      "ac": "AC1",
+      "check": "construct.pdf renders 5 pages (cover+3+params)",
+      "ok": true,
+      "detail": "pages=5 bytes=58750"
+    },
+    {
+      "ac": "AC1",
+      "check": "pdf text layer keeps the AC terms",
+      "ok": true,
+      "detail": "hits=['构成网格', '安全空间', '最小尺寸', 'X']"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16.svg is 16x16 px",
+      "ok": true,
+      "detail": "w=16 h=16"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16.svg viewBox is 0 0 16 16",
+      "ok": true,
+      "detail": "0 0 16 16"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16 path nodes land on integer pixels",
+      "ok": true,
+      "detail": "nodes=24"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16 stays inside the artboard",
+      "ok": true,
+      "detail": "range 0..16"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16 has no stroke paint",
+      "ok": true,
+      "detail": "stroke-free"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16@1x.png is exactly 16x16",
+      "ok": true,
+      "detail": "16x16"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16@1x.png is 1-bit hard-edged (no blend)",
+      "ok": true,
+      "detail": "colors=2 alpha=[255]"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-16@1x.png uses token colours only",
+      "ok": true,
+      "detail": "colours=[(22, 35, 46), (255, 255, 255)]"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24.svg is 24x24 px",
+      "ok": true,
+      "detail": "w=24 h=24"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24.svg viewBox is 0 0 24 24",
+      "ok": true,
+      "detail": "0 0 24 24"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24 path nodes land on integer pixels",
+      "ok": true,
+      "detail": "nodes=32"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24 stays inside the artboard",
+      "ok": true,
+      "detail": "range 0..24"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24 has no stroke paint",
+      "ok": true,
+      "detail": "stroke-free"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24@1x.png is exactly 24x24",
+      "ok": true,
+      "detail": "24x24"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24@1x.png is 1-bit hard-edged (no blend)",
+      "ok": true,
+      "detail": "colors=3 alpha=[255]"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-24@1x.png uses token colours only",
+      "ok": true,
+      "detail": "colours=[(14, 122, 106), (22, 35, 46), (255, 255, 255)]"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32.svg is 32x32 px",
+      "ok": true,
+      "detail": "w=32 h=32"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32.svg viewBox is 0 0 32 32",
+      "ok": true,
+      "detail": "0 0 32 32"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32 path nodes land on integer pixels",
+      "ok": true,
+      "detail": "nodes=48"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32 stays inside the artboard",
+      "ok": true,
+      "detail": "range 0..32"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32 has no stroke paint",
+      "ok": true,
+      "detail": "stroke-free"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32@1x.png is exactly 32x32",
+      "ok": true,
+      "detail": "32x32"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32@1x.png is 1-bit hard-edged (no blend)",
+      "ok": true,
+      "detail": "colors=3 alpha=[255]"
+    },
+    {
+      "ac": "AC2",
+      "check": "small-32@1x.png uses token colours only",
+      "ok": true,
+      "detail": "colours=[(14, 122, 106), (22, 35, 46), (255, 255, 255)]"
+    },
+    {
+      "ac": "AC2",
+      "check": "1:1 contact sheet of all three versions",
+      "ok": true,
+      "detail": "128x56"
+    },
+    {
+      "ac": "AC2",
+      "check": "8x pixel-check sheet exists",
+      "ok": true,
+      "detail": "previews/small-versions@8x-check.png"
+    },
+    {
+      "ac": "AC3",
+      "check": "no <image>/<text>/<tspan> in any SVG",
+      "ok": true,
+      "detail": "scanned=6 bad=[]"
+    },
+    {
+      "ac": "AC3",
+      "check": "all visible text is converted to outlines",
+      "ok": true,
+      "detail": "{\"logo\\\\master-combo.svg\": 19, \"logo\\\\master-mark.svg\": 2, \"logo\\\\small-16.svg\": 1, \"logo\\\\small-24.svg\": 2, \"logo\\\\small-32.svg\": 4, \"spec\\\\page-01-logo-construction.svg\": 71}"
+    },
+    {
+      "ac": "AC3",
+      "check": "painted shapes reference the design tokens",
+      "ok": true,
+      "detail": "refs=107 bad=[]"
+    },
+    {
+      "ac": "AC4",
+      "check": "every dimension is X-multiple or mm/px value",
+      "ok": true,
+      "detail": "dims=21 bad=[]"
+    },
+    {
+      "ac": "AC4",
+      "check": "each frame carries at least three dimensions",
+      "ok": true,
+      "detail": "{\"01\": 8, \"02\": 6, \"03\": 7}"
+    },
+    {
+      "ac": "AC4",
+      "check": "required X values and mm/px limits appear",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "ac": "AC4",
+      "check": "geometry total width label matches the artboard",
+      "ok": true,
+      "detail": "4.01X vs 4.01X"
+    },
+    {
+      "ac": "AC4",
+      "check": "clear-space total width = logo + 0.5X each side",
+      "ok": true,
+      "detail": "5.01X vs 5.01X"
+    },
+    {
+      "ac": "AC4",
+      "check": "mark is exactly 1X by 1X",
+      "ok": true,
+      "detail": "mark=1X"
+    },
+    {
+      "ac": "AC4",
+      "check": "inset spacing matches the 0.35X claim",
+      "ok": true,
+      "detail": "0.42/0.35/0.24/0.12"
+    },
+    {
+      "ac": "AC4",
+      "check": "small-16 geometry recorded",
+      "ok": true,
+      "detail": "ink=21.9%"
+    },
+    {
+      "ac": "AC4",
+      "check": "small-24 geometry recorded",
+      "ok": true,
+      "detail": "ink=20.8%"
+    },
+    {
+      "ac": "AC4",
+      "check": "small-32 geometry recorded",
+      "ok": true,
+      "detail": "ink=24.8%"
+    },
+    {
+      "ac": "HYG",
+      "check": "no absolute paths, IPs, secrets, placeholder words",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "ac": "HYG",
+      "check": "font subset is vendored for offline rebuild",
+      "ok": true,
+      "detail": "55760 bytes"
+    }
+  ]
+}

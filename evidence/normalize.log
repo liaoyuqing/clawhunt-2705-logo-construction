@@ -1,0 +1,8 @@
+logo/master-combo.svg | viewBox=0 0 4010 1070 | paths=19 | subpaths=56 | nodes=1433 | curves=259 | strokes=0 | text/image=none | fills=#0E7A6A,#16232E | bytes=26832 | OK
+logo/master-mark.svg | viewBox=0 0 1000 1000 | paths=2 | subpaths=3 | nodes=32 | curves=0 | strokes=0 | text/image=none | fills=#0E7A6A,#16232E | bytes=604 | OK
+logo/small-16.svg | viewBox=0 0 16 16 | paths=1 | subpaths=2 | nodes=24 | curves=0 | strokes=0 | text/image=none | fills=#16232E | bytes=464 | OK
+logo/small-24.svg | viewBox=0 0 24 24 | paths=2 | subpaths=3 | nodes=32 | curves=0 | strokes=0 | text/image=none | fills=#0E7A6A,#16232E | bytes=550 | OK
+logo/small-32.svg | viewBox=0 0 32 32 | paths=4 | subpaths=5 | nodes=48 | curves=0 | strokes=0 | text/image=none | fills=#0E7A6A,#16232E | bytes=708 | OK
+spec/page-01-logo-construction.svg | viewBox=0 0 1280 2260 | paths=71 | subpaths=1238 | nodes=36587 | curves=7339 | strokes=51 | text/image=none | fills=#0E7A6A,#16232E,none | bytes=358466 | OK
+
+total svg: 6, failures: 0
