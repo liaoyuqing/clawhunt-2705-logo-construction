@@ -1,0 +1,11 @@
+{
+  "name": "ClawHunt 2705 · 标志标准制图生成器",
+  "id": "clawhunt-2705-logo-construction-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  }
+}

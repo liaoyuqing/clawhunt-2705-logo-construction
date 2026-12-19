@@ -1,0 +1,693 @@
+{
+  "schema": "clawhunt-2705-figma-plugin-mock/1",
+  "kind": "model_mock_not_runtime_evidence",
+  "note": "Real generated code.js executed against tools/figma_mock.mjs in Node. No Figma app, rendering, .fig or PDF is produced or claimed here.",
+  "plugin": {
+    "manifest": "figma/plugin/manifest.json",
+    "code": "figma/plugin/code.js",
+    "bytes": 65769,
+    "lfBytes": 65769,
+    "sha256": "12699fa3933ea6c8f3e4451214d89e231e50c8758eea2847d63910f539f478ba"
+  },
+  "total": 135,
+  "passed": 135,
+  "failed": 0,
+  "ok": true,
+  "checks": [
+    {
+      "name": "manifest.name/id local development plugin",
+      "pass": true,
+      "detail": "ClawHunt 2705 · 标志标准制图生成器"
+    },
+    {
+      "name": "manifest main=code.js api=1.0.0 editorType=[figma]",
+      "pass": true,
+      "detail": "{\"name\":\"ClawHunt 2705 · 标志标准制图生成器\",\"id\":\"clawhunt-2705-logo-construction-builder\",\"api\":\"1.0.0\",\"main\":\"code.js\",\"editorType\":[\"figma\"],\"documentAccess\":\"dynamic-page\",\"networkAccess\":{\"allowedDomains\":[\"none\"]}}"
+    },
+    {
+      "name": "manifest dynamic-page access",
+      "pass": true,
+      "detail": "dynamic-page"
+    },
+    {
+      "name": "manifest offline allowedDomains none",
+      "pass": true,
+      "detail": "{\"allowedDomains\":[\"none\"]}"
+    },
+    {
+      "name": "code.js exists non-trivial and syntax-loaded by vm",
+      "pass": true,
+      "detail": "65769 bytes"
+    },
+    {
+      "name": "code.js generated banner and no external JS imports",
+      "pass": true,
+      "detail": "12699fa3933ea6c8f3e4451214d89e231e50c8758eea2847d63910f539f478ba"
+    },
+    {
+      "name": "code.js no fetch/XHR/WebSocket or remote http(s) URLs",
+      "pass": true,
+      "detail": "offline static scan; SVG xmlns namespace excluded"
+    },
+    {
+      "name": "code.js no unresolved data marker",
+      "pass": true,
+      "detail": "inline DATA only"
+    },
+    {
+      "name": "mock run did not throw",
+      "pass": true,
+      "detail": "no exception"
+    },
+    {
+      "name": "main returns ok report and stored pluginData matches",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "stored report schema",
+      "pass": true,
+      "detail": "clawhunt-2705-figma-build/1"
+    },
+    {
+      "name": "root 2705.status=ok",
+      "pass": true,
+      "detail": "ok"
+    },
+    {
+      "name": "embedded geometry deep-equals spec/geometry.json",
+      "pass": true,
+      "detail": "geometry.json"
+    },
+    {
+      "name": "embedded component count=5",
+      "pass": true,
+      "detail": "master-combo,master-mark,small-16,small-24,small-32"
+    },
+    {
+      "name": "component input master-combo embedded SVG equals repo file",
+      "pass": true,
+      "detail": "4010x1070 logo/master-combo.svg"
+    },
+    {
+      "name": "component input master-combo path count 19",
+      "pass": true,
+      "detail": "19"
+    },
+    {
+      "name": "component input master-combo placement",
+      "pass": true,
+      "detail": "80,180"
+    },
+    {
+      "name": "component source digest master-combo",
+      "pass": true,
+      "detail": "2e6d42394b8f404b"
+    },
+    {
+      "name": "component input master-mark embedded SVG equals repo file",
+      "pass": true,
+      "detail": "1000x1000 logo/master-mark.svg"
+    },
+    {
+      "name": "component input master-mark path count 2",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "component input master-mark placement",
+      "pass": true,
+      "detail": "80,1420"
+    },
+    {
+      "name": "component source digest master-mark",
+      "pass": true,
+      "detail": "78bc861fc77f5270"
+    },
+    {
+      "name": "component input small-16 embedded SVG equals repo file",
+      "pass": true,
+      "detail": "16x16 logo/small-16.svg"
+    },
+    {
+      "name": "component input small-16 path count 1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "component input small-16 placement",
+      "pass": true,
+      "detail": "1200,1420"
+    },
+    {
+      "name": "component source digest small-16",
+      "pass": true,
+      "detail": "34617a00f58c8369"
+    },
+    {
+      "name": "component input small-24 embedded SVG equals repo file",
+      "pass": true,
+      "detail": "24x24 logo/small-24.svg"
+    },
+    {
+      "name": "component input small-24 path count 2",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "component input small-24 placement",
+      "pass": true,
+      "detail": "1500,1420"
+    },
+    {
+      "name": "component source digest small-24",
+      "pass": true,
+      "detail": "9fde7f6a29bf6bc8"
+    },
+    {
+      "name": "component input small-32 embedded SVG equals repo file",
+      "pass": true,
+      "detail": "32x32 logo/small-32.svg"
+    },
+    {
+      "name": "component input small-32 path count 4",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "component input small-32 placement",
+      "pass": true,
+      "detail": "1800,1420"
+    },
+    {
+      "name": "component source digest small-32",
+      "pass": true,
+      "detail": "dc6635d47da42838"
+    },
+    {
+      "name": "component input master-combo Figma SVG sanitizer preserves every path d and fill",
+      "pass": true,
+      "detail": "19 paths d/fill identical"
+    },
+    {
+      "name": "component input master-combo Figma SVG sanitizer drops style/title/role/aria/data-token",
+      "pass": true,
+      "detail": "26790 -> 26084 chars"
+    },
+    {
+      "name": "component input master-mark Figma SVG sanitizer preserves every path d and fill",
+      "pass": true,
+      "detail": "2 paths d/fill identical"
+    },
+    {
+      "name": "component input master-mark Figma SVG sanitizer drops style/title/role/aria/data-token",
+      "pass": true,
+      "detail": "558 -> 295 chars"
+    },
+    {
+      "name": "component input small-16 Figma SVG sanitizer preserves every path d and fill",
+      "pass": true,
+      "detail": "1 paths d/fill identical"
+    },
+    {
+      "name": "component input small-16 Figma SVG sanitizer drops style/title/role/aria/data-token",
+      "pass": true,
+      "detail": "422 -> 191 chars"
+    },
+    {
+      "name": "component input small-24 Figma SVG sanitizer preserves every path d and fill",
+      "pass": true,
+      "detail": "2 paths d/fill identical"
+    },
+    {
+      "name": "component input small-24 Figma SVG sanitizer drops style/title/role/aria/data-token",
+      "pass": true,
+      "detail": "508 -> 249 chars"
+    },
+    {
+      "name": "component input small-32 Figma SVG sanitizer preserves every path d and fill",
+      "pass": true,
+      "detail": "4 paths d/fill identical"
+    },
+    {
+      "name": "component input small-32 Figma SVG sanitizer drops style/title/role/aria/data-token",
+      "pass": true,
+      "detail": "666 -> 351 chars"
+    },
+    {
+      "name": "source digest geometry.json",
+      "pass": true,
+      "detail": "f2992408c983de73d7a4896d13a1085990e2ebf738dbeb0012023a41dfc684a4"
+    },
+    {
+      "name": "exactly two pages after fresh-file run",
+      "pass": true,
+      "detail": "01 标志制图 | 02 主组件"
+    },
+    {
+      "name": "page order spec then lib; default blank Page 1 adopted",
+      "pass": true,
+      "detail": "pagesCreated=2 (1 seeded Page 1 + 1 lib page)"
+    },
+    {
+      "name": "report pages list exact",
+      "pass": true,
+      "detail": "[{\"name\":\"01 标志制图\",\"id\":\"page-2\",\"role\":\"spec\"},{\"name\":\"02 主组件\",\"id\":\"page-3\",\"role\":\"lib\"}]"
+    },
+    {
+      "name": "spec page report identity",
+      "pass": true,
+      "detail": "{\"name\":\"01 标志制图\",\"nodeId\":\"page-2\",\"topLevelNodeCount\":3}"
+    },
+    {
+      "name": "lib page report identity and 12 top-level nodes",
+      "pass": true,
+      "detail": "{\"name\":\"02 主组件\",\"nodeId\":\"page-3\",\"topLevelNodeCount\":12,\"componentCount\":5}"
+    },
+    {
+      "name": "painted page backgrounds recorded",
+      "pass": true,
+      "detail": "page backgrounds"
+    },
+    {
+      "name": "ownership pluginData on root and pages",
+      "pass": true,
+      "detail": "owner markers"
+    },
+    {
+      "name": "root report pluginData within 100kB",
+      "pass": true,
+      "detail": "9184 chars max"
+    },
+    {
+      "name": "library page has exactly 5 COMPONENT nodes",
+      "pass": true,
+      "detail": "master-combo · 主标志组合 | master-mark · 纯图形主稿 | small-16 · 小尺寸 16 px | small-24 · 小尺寸 24 px | small-32 · 小尺寸 32 px"
+    },
+    {
+      "name": "report components length 5 in planned order",
+      "pass": true,
+      "detail": "master-combo,master-mark,small-16,small-24,small-32"
+    },
+    {
+      "name": "component node master-combo type/name/dimensions",
+      "pass": true,
+      "detail": "COMPONENT 4010x1070"
+    },
+    {
+      "name": "component node master-combo position and parent",
+      "pass": true,
+      "detail": "80,180"
+    },
+    {
+      "name": "component node master-combo owns SVG vector children",
+      "pass": true,
+      "detail": "children=2 types=GROUP+GROUP"
+    },
+    {
+      "name": "component node master-combo fills transparent and pluginData role",
+      "pass": true,
+      "detail": "logo/master-combo.svg"
+    },
+    {
+      "name": "component label text for master-combo",
+      "pass": true,
+      "detail": "master-combo · 主标志组合"
+    },
+    {
+      "name": "component node master-mark type/name/dimensions",
+      "pass": true,
+      "detail": "COMPONENT 1000x1000"
+    },
+    {
+      "name": "component node master-mark position and parent",
+      "pass": true,
+      "detail": "80,1420"
+    },
+    {
+      "name": "component node master-mark owns SVG vector children",
+      "pass": true,
+      "detail": "children=1 types=GROUP"
+    },
+    {
+      "name": "component node master-mark fills transparent and pluginData role",
+      "pass": true,
+      "detail": "logo/master-mark.svg"
+    },
+    {
+      "name": "component label text for master-mark",
+      "pass": true,
+      "detail": "master-mark · 纯图形主稿"
+    },
+    {
+      "name": "component node small-16 type/name/dimensions",
+      "pass": true,
+      "detail": "COMPONENT 16x16"
+    },
+    {
+      "name": "component node small-16 position and parent",
+      "pass": true,
+      "detail": "1200,1420"
+    },
+    {
+      "name": "component node small-16 owns SVG vector children",
+      "pass": true,
+      "detail": "children=1 types=GROUP"
+    },
+    {
+      "name": "component node small-16 fills transparent and pluginData role",
+      "pass": true,
+      "detail": "logo/small-16.svg"
+    },
+    {
+      "name": "component label text for small-16",
+      "pass": true,
+      "detail": "small-16 · 小尺寸 16 px"
+    },
+    {
+      "name": "component node small-24 type/name/dimensions",
+      "pass": true,
+      "detail": "COMPONENT 24x24"
+    },
+    {
+      "name": "component node small-24 position and parent",
+      "pass": true,
+      "detail": "1500,1420"
+    },
+    {
+      "name": "component node small-24 owns SVG vector children",
+      "pass": true,
+      "detail": "children=1 types=GROUP"
+    },
+    {
+      "name": "component node small-24 fills transparent and pluginData role",
+      "pass": true,
+      "detail": "logo/small-24.svg"
+    },
+    {
+      "name": "component label text for small-24",
+      "pass": true,
+      "detail": "small-24 · 小尺寸 24 px"
+    },
+    {
+      "name": "component node small-32 type/name/dimensions",
+      "pass": true,
+      "detail": "COMPONENT 32x32"
+    },
+    {
+      "name": "component node small-32 position and parent",
+      "pass": true,
+      "detail": "1800,1420"
+    },
+    {
+      "name": "component node small-32 owns SVG vector children",
+      "pass": true,
+      "detail": "children=1 types=GROUP"
+    },
+    {
+      "name": "component node small-32 fills transparent and pluginData role",
+      "pass": true,
+      "detail": "logo/small-32.svg"
+    },
+    {
+      "name": "component label text for small-32",
+      "pass": true,
+      "detail": "small-32 · 小尺寸 32 px"
+    },
+    {
+      "name": "wrapper SVGs removed from lib page",
+      "pass": true,
+      "detail": "removed wrappers=5"
+    },
+    {
+      "name": "library headings native text",
+      "pass": true,
+      "detail": "heading + subtitle"
+    },
+    {
+      "name": "spec page exactly 3 top-level FRAME nodes",
+      "pass": true,
+      "detail": "FRAME:01 构成网格 | FRAME:02 安全空间 | FRAME:03 最小尺寸"
+    },
+    {
+      "name": "spec page has no COMPONENT/COMPONENT_SET",
+      "pass": true,
+      "detail": "no masters on spec page"
+    },
+    {
+      "name": "frame 01 exists exact name 01 构成网格",
+      "pass": true,
+      "detail": "01 构成网格"
+    },
+    {
+      "name": "frame 01 type/size/position 1200x700",
+      "pass": true,
+      "detail": "40,40 1200x700"
+    },
+    {
+      "name": "frame 01 paper fill and grid stroke",
+      "pass": true,
+      "detail": "#FFFFFF / #C9D2D8"
+    },
+    {
+      "name": "frame 01 first child title then subtitle",
+      "pass": true,
+      "detail": "01 构成网格 | Construction grid · X = 标志图形高度"
+    },
+    {
+      "name": "frame 01 has 8 annotation TEXT nodes",
+      "pass": true,
+      "detail": "nodes=8 report=8"
+    },
+    {
+      "name": "frame 01 report annotations count 8",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "frame 02 exists exact name 02 安全空间",
+      "pass": true,
+      "detail": "02 安全空间"
+    },
+    {
+      "name": "frame 02 type/size/position 1200x700",
+      "pass": true,
+      "detail": "40,780 1200x700"
+    },
+    {
+      "name": "frame 02 paper fill and grid stroke",
+      "pass": true,
+      "detail": "#FFFFFF / #C9D2D8"
+    },
+    {
+      "name": "frame 02 first child title then subtitle",
+      "pass": true,
+      "detail": "02 安全空间 | Clear space · 四周最小留白 0.5X"
+    },
+    {
+      "name": "frame 02 has 6 annotation TEXT nodes",
+      "pass": true,
+      "detail": "nodes=6 report=6"
+    },
+    {
+      "name": "frame 02 report annotations count 6",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "frame 03 exists exact name 03 最小尺寸",
+      "pass": true,
+      "detail": "03 最小尺寸"
+    },
+    {
+      "name": "frame 03 type/size/position 1200x700",
+      "pass": true,
+      "detail": "40,1520 1200x700"
+    },
+    {
+      "name": "frame 03 paper fill and grid stroke",
+      "pass": true,
+      "detail": "#FFFFFF / #C9D2D8"
+    },
+    {
+      "name": "frame 03 first child title then subtitle",
+      "pass": true,
+      "detail": "03 最小尺寸 | Minimum size · 印刷 mm / 屏幕 px"
+    },
+    {
+      "name": "frame 03 has 7 annotation TEXT nodes",
+      "pass": true,
+      "detail": "nodes=7 report=7"
+    },
+    {
+      "name": "frame 03 report annotations count 7",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "name": "flattened report annotation count 21",
+      "pass": true,
+      "detail": "21"
+    },
+    {
+      "name": "all 21 annotations match expected value/area/style/position",
+      "pass": true,
+      "detail": "21 x 12 fields"
+    },
+    {
+      "name": "annotation values/areas exactly equal geometry.json order",
+      "pass": true,
+      "detail": "{\"neutral\":14,\"print\":2,\"screen\":5}"
+    },
+    {
+      "name": "annotation counts by area neutral=14 print=2 screen=5",
+      "pass": true,
+      "detail": "{\"neutral\":14,\"print\":2,\"screen\":5}"
+    },
+    {
+      "name": "geometry consistency flags true",
+      "pass": true,
+      "detail": "{\"ann\":true,\"inst\":true}"
+    },
+    {
+      "name": "annotation DOM order equals report order per frame",
+      "pass": true,
+      "detail": "creation/append order"
+    },
+    {
+      "name": "exactly 5 report instances",
+      "pass": true,
+      "detail": "{\"frames\":3,\"components\":5,\"instances\":5}"
+    },
+    {
+      "name": "instancesByFrame equals geometry.instances.byFrame",
+      "pass": true,
+      "detail": "{\"01\":[\"master-combo\"],\"02\":[\"master-combo\"],\"03\":[\"small-16\",\"small-24\",\"small-32\"]}"
+    },
+    {
+      "name": "all 5 instances reference planned COMPONENT with geometry/scale",
+      "pass": true,
+      "detail": "5 instances x 7 checks"
+    },
+    {
+      "name": "both frame 01 and 02 instances share the same master-combo component",
+      "pass": true,
+      "detail": "component-9"
+    },
+    {
+      "name": "frame 01/02 instance counts 1 each; frame 03 count 3",
+      "pass": true,
+      "detail": "1/1/3"
+    },
+    {
+      "name": "frame 03 instance order small-16, small-24, small-32",
+      "pass": true,
+      "detail": "small-16,small-24,small-32"
+    },
+    {
+      "name": "master-mark has no instances in spec frames",
+      "pass": true,
+      "detail": "library-only auxiliary component"
+    },
+    {
+      "name": "spec page contains only FRAME/RECTANGLE/TEXT/INSTANCE nodes",
+      "pass": true,
+      "detail": "FRAME,TEXT,RECTANGLE,INSTANCE"
+    },
+    {
+      "name": "no raw vector logo nodes on spec page (all logos are instances)",
+      "pass": true,
+      "detail": "vector-like nodes outside instances=0"
+    },
+    {
+      "name": "fonts loaded Noto Sans SC regular+bold, no fallback",
+      "pass": true,
+      "detail": "{\"family\":\"Noto Sans SC\",\"regular\":\"Regular\",\"bold\":\"Bold\",\"fallback\":false,\"attempts\":[\"Noto Sans SC\"]}"
+    },
+    {
+      "name": "mock observed only Noto Sans SC font loads",
+      "pass": true,
+      "detail": "Noto Sans SC|Regular, Noto Sans SC|Bold"
+    },
+    {
+      "name": "all spec text nodes are non-empty native TEXT with loaded font",
+      "pass": true,
+      "detail": "text nodes=43"
+    },
+    {
+      "name": "required Chinese/English native captions present",
+      "pass": true,
+      "detail": "18 strings"
+    },
+    {
+      "name": "no undefined/NaN/[object Object] text in spec page",
+      "pass": true,
+      "detail": "clean"
+    },
+    {
+      "name": "fallback path still builds with explicit fonts.fallback=true",
+      "pass": true,
+      "detail": "{\"family\":\"Inter\",\"regular\":\"Regular\",\"bold\":\"Bold\",\"fallback\":true,\"attempts\":[\"Noto Sans SC\",\"Noto Sans CJK SC\",\"Source Han Sans SC\",\"Microsoft YaHei\",\"PingFang SC\",\"Inter\"]}"
+    },
+    {
+      "name": "fallback success UI warns about CJK fallback",
+      "pass": true,
+      "detail": "warning present"
+    },
+    {
+      "name": "success showUI called once; plugin stays open for report copy",
+      "pass": true,
+      "detail": "1 UI / closed=null"
+    },
+    {
+      "name": "success UI contains result summary and copyable full report",
+      "pass": true,
+      "detail": "25013 chars"
+    },
+    {
+      "name": "success UI report row includes component and instance counts",
+      "pass": true,
+      "detail": "summary text"
+    },
+    {
+      "name": "success notification emitted",
+      "pass": true,
+      "detail": "2705 完成：3 张规范图 · 5 个主组件 · 5 个实例 · 21 条标注"
+    },
+    {
+      "name": "viewport scrolled to spec first frame, currentPage=spec",
+      "pass": true,
+      "detail": "[[\"frame-27\"]]"
+    },
+    {
+      "name": "timestamps ISO parseable and start<=finish",
+      "pass": true,
+      "detail": "2026-12-19T13:37:17.412Z -> 2026-12-19T13:37:17.420Z"
+    },
+    {
+      "name": "second run ok and reuses both owned pages",
+      "pass": true,
+      "detail": "01 标志制图 | 02 主组件"
+    },
+    {
+      "name": "rerun no duplicate frames/components/annotations/instances",
+      "pass": true,
+      "detail": "{\"specFrameCount\":3,\"componentCount\":5,\"componentInstanceCount\":5,\"annotationCount\":21,\"annotationsMatchGeometry\":true,\"instancesMatchGeometry\":true,\"frameNames\":[\"构成网格\",\"安全空间\",\"最小尺寸\"],\"annotationsByArea\":{\"neutral\":14,\"print\":2,\"screen\":5},\"annotationsByFrame\":{\"01\":8,\"02\":6,\"03\":7},\"instancesByFrame\":{\"01\":[\"master-combo\"],\"02\":[\"master-combo\"],\"03\":[\"small-16\",\"small-24\",\"small-32\"]}}"
+    },
+    {
+      "name": "rerun builds fresh nodes with same names and removes old wrappers",
+      "pass": true,
+      "detail": "removed wrappers=10"
+    },
+    {
+      "name": "unrelated non-empty page is not reused, renamed or removed",
+      "pass": true,
+      "detail": "01 标志制图 | Notes 原始页 | 02 主组件"
+    },
+    {
+      "name": "non-empty document gets new spec/lib pages with exact structure",
+      "pass": true,
+      "detail": "01 标志制图 | Notes 原始页 | 02 主组件"
+    }
+  ]
+}

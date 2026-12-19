@@ -1,0 +1,632 @@
+{
+  "schema": "clawhunt-2705-figma-evidence/1",
+  "scope": "figma_desktop_runtime_evidence",
+  "ok": true,
+  "total": 90,
+  "passed": 90,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "record_schema",
+      "pass": true,
+      "detail": "clawhunt-2705-figma-artifacts/1"
+    },
+    {
+      "name": "record_order_rework",
+      "pass": true,
+      "detail": "[2705, 1]"
+    },
+    {
+      "name": "record_scope_is_real_figma_runtime",
+      "pass": true,
+      "detail": "figma_desktop_runtime_evidence"
+    },
+    {
+      "name": "run_is_figma_desktop",
+      "pass": true,
+      "detail": "Figma Desktop 126.12.8"
+    },
+    {
+      "name": "run_platform_recorded",
+      "pass": true,
+      "detail": "Windows zh-CN"
+    },
+    {
+      "name": "run_executed_at_iso",
+      "pass": true,
+      "detail": "2026-12-19T13:21:24.311Z"
+    },
+    {
+      "name": "run_method_import_manifest_run_plugin",
+      "pass": true,
+      "detail": "['在 Figma Desktop 126.12.8（Windows zh-CN）用 Ctrl+N 新建空白 Design 文件（Untitled，Drafts / Free）', 'Main menu > Plugins > Development > Import plugin from manifest… 导入仓库 figma/plugin/manifest.json', '在新建文件中运行本地开发插件 ClawHunt 2705 · 标志标准制图生成器；从成功报告面板的文本框原样取出完整 JSON（15939 字节）保存为 docs/checks/figma-real-run.json', '关闭报告面板，回到「01 标志制图」页按 Shift+1 总览并截屏', 'Main menu > File > Save local copy… 保存 Figma 本地副本为 figma/2705-logo-construction.fig', '在「01 标志制图」页 Main menu > File > Export frames to PDF…（sRGB，Quality Medium）从该页导出 spec/figma-page-01-logo-construction.pdf', '在「02 主组件」选中 master-combo、在「01 标志制图」选中实例与 03 最小尺寸帧，用 Pillow ImageGrab 截取 2560x1440 原始全屏 PNG']"
+    },
+    {
+      "name": "run_method_save_local_copy",
+      "pass": true,
+      "detail": "['在 Figma Desktop 126.12.8（Windows zh-CN）用 Ctrl+N 新建空白 Design 文件（Untitled，Drafts / Free）', 'Main menu > Plugins > Development > Import plugin from manifest… 导入仓库 figma/plugin/manifest.json', '在新建文件中运行本地开发插件 ClawHunt 2705 · 标志标准制图生成器；从成功报告面板的文本框原样取出完整 JSON（15939 字节）保存为 docs/checks/figma-real-run.json', '关闭报告面板，回到「01 标志制图」页按 Shift+1 总览并截屏', 'Main menu > File > Save local copy… 保存 Figma 本地副本为 figma/2705-logo-construction.fig', '在「01 标志制图」页 Main menu > File > Export frames to PDF…（sRGB，Quality Medium）从该页导出 spec/figma-page-01-logo-construction.pdf', '在「02 主组件」选中 master-combo、在「01 标志制图」选中实例与 03 最小尺寸帧，用 Pillow ImageGrab 截取 2560x1440 原始全屏 PNG']"
+    },
+    {
+      "name": "run_method_export_frames_pdf",
+      "pass": true,
+      "detail": "['在 Figma Desktop 126.12.8（Windows zh-CN）用 Ctrl+N 新建空白 Design 文件（Untitled，Drafts / Free）', 'Main menu > Plugins > Development > Import plugin from manifest… 导入仓库 figma/plugin/manifest.json', '在新建文件中运行本地开发插件 ClawHunt 2705 · 标志标准制图生成器；从成功报告面板的文本框原样取出完整 JSON（15939 字节）保存为 docs/checks/figma-real-run.json', '关闭报告面板，回到「01 标志制图」页按 Shift+1 总览并截屏', 'Main menu > File > Save local copy… 保存 Figma 本地副本为 figma/2705-logo-construction.fig', '在「01 标志制图」页 Main menu > File > Export frames to PDF…（sRGB，Quality Medium）从该页导出 spec/figma-page-01-logo-construction.pdf', '在「02 主组件」选中 master-combo、在「01 标志制图」选中实例与 03 最小尺寸帧，用 Pillow ImageGrab 截取 2560x1440 原始全屏 PNG']"
+    },
+    {
+      "name": "run_not_mcp_or_mock_execution",
+      "pass": true,
+      "detail": "['未用 Figma MCP 或任何远程 MCP 写入画布', '未用 mock 替身生成任何证据产物；tools/figma_mock.mjs 只用于插件代码回归检查']"
+    },
+    {
+      "name": "run_manifest_id_matches",
+      "pass": true,
+      "detail": "clawhunt-2705-logo-construction-builder"
+    },
+    {
+      "name": "plugin_code_live_hash_matches_record",
+      "pass": true,
+      "detail": "12699fa3933ea6c8f3e4451214d89e231e50c8758eea2847d63910f539f478ba"
+    },
+    {
+      "name": "plugin_manifest_live_hash_matches_record",
+      "pass": true,
+      "detail": "0b687b7779203cc2fd2142e2869705c9d91711e4651ea965d4ba6b5694c89d10"
+    },
+    {
+      "name": "mock_report_green_and_bound_to_live_code",
+      "pass": true,
+      "detail": "135/135"
+    },
+    {
+      "name": "record_runtime_report_live_hash",
+      "pass": true,
+      "detail": "48cdedc68930235be36de224f5cd8a77f3467905edb95a30c326f5ee6dbd93bd"
+    },
+    {
+      "name": "runtime_report_schema",
+      "pass": true,
+      "detail": "clawhunt-2705-figma-build/1"
+    },
+    {
+      "name": "runtime_report_ok",
+      "pass": true,
+      "detail": "True"
+    },
+    {
+      "name": "runtime_plugin_name_matches_manifest",
+      "pass": true,
+      "detail": "{'name': 'ClawHunt 2705 · 标志标准制图生成器', 'version': '1.0.0', 'dataSchema': 'clawhunt-2705-figma-data/1'}"
+    },
+    {
+      "name": "runtime_timestamps_iso_ordered",
+      "pass": true,
+      "detail": "2026-12-19T13:21:24.311Z -> 2026-12-19T13:21:26.324Z"
+    },
+    {
+      "name": "runtime_loaded_nonfallback_cjk_font",
+      "pass": true,
+      "detail": "{'family': 'Noto Sans SC', 'regular': 'Regular', 'bold': 'Bold', 'fallback': False, 'attempts': ['Noto Sans SC']}"
+    },
+    {
+      "name": "runtime_font_weight_styles_present",
+      "pass": true,
+      "detail": "{'family': 'Noto Sans SC', 'regular': 'Regular', 'bold': 'Bold', 'fallback': False, 'attempts': ['Noto Sans SC']}"
+    },
+    {
+      "name": "runtime_document_has_two_pages",
+      "pass": true,
+      "detail": "[{'name': '01 标志制图', 'id': '0:1', 'role': 'spec'}, {'name': '02 主组件', 'id': '1:2', 'role': 'lib'}]"
+    },
+    {
+      "name": "runtime_page_roles_spec_then_lib",
+      "pass": true,
+      "detail": "['spec', 'lib']"
+    },
+    {
+      "name": "runtime_spec_page_name_count",
+      "pass": true,
+      "detail": "{'name': '01 标志制图', 'nodeId': '0:1', 'topLevelNodeCount': 3}"
+    },
+    {
+      "name": "runtime_lib_page_name_count",
+      "pass": true,
+      "detail": "{'name': '02 主组件', 'nodeId': '1:2', 'topLevelNodeCount': 12, 'componentCount': 5}"
+    },
+    {
+      "name": "runtime_spec_lib_ids_match_pages",
+      "pass": true,
+      "detail": "['0:1', '1:2']"
+    },
+    {
+      "name": "runtime_summary_counts",
+      "pass": true,
+      "detail": "{'specFrameCount': 3, 'componentCount': 5, 'componentInstanceCount': 5, 'annotationCount': 21, 'annotationsMatchGeometry': True, 'instancesMatchGeometry': True, 'frameNames': ['构成网格', '安全空间', '最小尺寸'], 'annotationsByArea': {'neutral': 14, 'print': 2, 'screen': 5}, 'annotationsByFrame': {'01': 8, '02': 6, '03': 7}, 'instancesByFrame': {'01': ['master-combo'], '02': ['master-combo'], '03': ['small-16', 'small-24', 'small-32']}}"
+    },
+    {
+      "name": "runtime_summary_geometry_flags",
+      "pass": true,
+      "detail": "{'specFrameCount': 3, 'componentCount': 5, 'componentInstanceCount': 5, 'annotationCount': 21, 'annotationsMatchGeometry': True, 'instancesMatchGeometry': True, 'frameNames': ['构成网格', '安全空间', '最小尺寸'], 'annotationsByArea': {'neutral': 14, 'print': 2, 'screen': 5}, 'annotationsByFrame': {'01': 8, '02': 6, '03': 7}, 'instancesByFrame': {'01': ['master-combo'], '02': ['master-combo'], '03': ['small-16', 'small-24', 'small-32']}}"
+    },
+    {
+      "name": "runtime_summary_frame_names",
+      "pass": true,
+      "detail": "['构成网格', '安全空间', '最小尺寸']"
+    },
+    {
+      "name": "runtime_summary_annotations_by_area",
+      "pass": true,
+      "detail": "{'neutral': 14, 'print': 2, 'screen': 5}"
+    },
+    {
+      "name": "runtime_summary_annotations_by_frame",
+      "pass": true,
+      "detail": "{'01': 8, '02': 6, '03': 7}"
+    },
+    {
+      "name": "runtime_summary_instances_by_frame",
+      "pass": true,
+      "detail": "{'01': ['master-combo'], '02': ['master-combo'], '03': ['small-16', 'small-24', 'small-32']}"
+    },
+    {
+      "name": "runtime_three_frame_reports",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "runtime_frame_01_identity_size_position",
+      "pass": true,
+      "detail": "01 构成网格 1200x700 @(40,40)"
+    },
+    {
+      "name": "runtime_frame_02_identity_size_position",
+      "pass": true,
+      "detail": "02 安全空间 1200x700 @(40,780)"
+    },
+    {
+      "name": "runtime_frame_03_identity_size_position",
+      "pass": true,
+      "detail": "03 最小尺寸 1200x700 @(40,1520)"
+    },
+    {
+      "name": "runtime_five_component_reports",
+      "pass": true,
+      "detail": "['master-combo', 'master-mark', 'small-16', 'small-24', 'small-32']"
+    },
+    {
+      "name": "runtime_component_master-combo",
+      "pass": true,
+      "detail": "master-combo master-combo · 主标志组合 type=COMPONENT 4010x1070 children=2 types=['GROUP', 'GROUP']"
+    },
+    {
+      "name": "runtime_component_master-combo_vector_only_children",
+      "pass": true,
+      "detail": "['GROUP', 'GROUP']"
+    },
+    {
+      "name": "runtime_component_master-mark",
+      "pass": true,
+      "detail": "master-mark master-mark · 纯图形主稿 type=COMPONENT 1000x1000 children=1 types=['GROUP']"
+    },
+    {
+      "name": "runtime_component_master-mark_vector_only_children",
+      "pass": true,
+      "detail": "['GROUP']"
+    },
+    {
+      "name": "runtime_component_small-16",
+      "pass": true,
+      "detail": "small-16 small-16 · 小尺寸 16 px type=COMPONENT 16x16 children=1 types=['GROUP']"
+    },
+    {
+      "name": "runtime_component_small-16_vector_only_children",
+      "pass": true,
+      "detail": "['GROUP']"
+    },
+    {
+      "name": "runtime_component_small-24",
+      "pass": true,
+      "detail": "small-24 small-24 · 小尺寸 24 px type=COMPONENT 24x24 children=1 types=['GROUP']"
+    },
+    {
+      "name": "runtime_component_small-24_vector_only_children",
+      "pass": true,
+      "detail": "['GROUP']"
+    },
+    {
+      "name": "runtime_component_small-32",
+      "pass": true,
+      "detail": "small-32 small-32 · 小尺寸 32 px type=COMPONENT 32x32 children=1 types=['GROUP']"
+    },
+    {
+      "name": "runtime_component_small-32_vector_only_children",
+      "pass": true,
+      "detail": "['GROUP']"
+    },
+    {
+      "name": "runtime_annotation_count_21",
+      "pass": true,
+      "detail": "21"
+    },
+    {
+      "name": "runtime_annotation_values_equal_geometry",
+      "pass": true,
+      "detail": "21 values compared in order"
+    },
+    {
+      "name": "runtime_annotation_layout_matches_spec",
+      "pass": true,
+      "detail": "21 native annotations checked for value/font/anchor/baseline/bounds"
+    },
+    {
+      "name": "runtime_instance_count_5",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "runtime_instance_01_master-combo",
+      "pass": true,
+      "detail": "INSTANCE 实例 / master-combo / 01 构成网格 ref=master-combo · 主标志组合 842.1x224.7 @(150,250) scale=0.21"
+    },
+    {
+      "name": "runtime_instance_02_master-combo",
+      "pass": true,
+      "detail": "INSTANCE 实例 / master-combo / 02 安全空间 ref=master-combo · 主标志组合 802x214 @(200,280) scale=0.2"
+    },
+    {
+      "name": "runtime_instance_03_small-16",
+      "pass": true,
+      "detail": "INSTANCE 实例 / small-16 / 03 最小尺寸 ref=small-16 · 小尺寸 16 px 80x80 @(750,390) scale=5"
+    },
+    {
+      "name": "runtime_instance_03_small-24",
+      "pass": true,
+      "detail": "INSTANCE 实例 / small-24 / 03 最小尺寸 ref=small-24 · 小尺寸 24 px 120x120 @(860,350) scale=5"
+    },
+    {
+      "name": "runtime_instance_03_small-32",
+      "pass": true,
+      "detail": "INSTANCE 实例 / small-32 / 03 最小尺寸 ref=small-32 · 小尺寸 32 px 160x160 @(1000,310) scale=5"
+    },
+    {
+      "name": "runtime_instances_all_match_spec",
+      "pass": true,
+      "detail": "5 INSTANCE rows match COMPONENT ids and geometry"
+    },
+    {
+      "name": "runtime_two_master_combo_instances_share_master",
+      "pass": true,
+      "detail": "1:27"
+    },
+    {
+      "name": "runtime_master_mark_not_placed_in_spec",
+      "pass": true,
+      "detail": "library-only auxiliary component"
+    },
+    {
+      "name": "artifact_recorded_docs/checks/figma-real-run.json",
+      "pass": true,
+      "detail": "recorded"
+    },
+    {
+      "name": "artifact_recorded_figma/2705-logo-construction.fig",
+      "pass": true,
+      "detail": "recorded"
+    },
+    {
+      "name": "artifact_recorded_spec/figma-page-01-logo-construction.pdf",
+      "pass": true,
+      "detail": "recorded"
+    },
+    {
+      "name": "artifact_recorded_docs/screenshots/figma-page-01-overview.png",
+      "pass": true,
+      "detail": "recorded"
+    },
+    {
+      "name": "artifact_recorded_docs/screenshots/figma-master-component.png",
+      "pass": true,
+      "detail": "recorded"
+    },
+    {
+      "name": "artifact_recorded_docs/screenshots/figma-instance-reference.png",
+      "pass": true,
+      "detail": "recorded"
+    },
+    {
+      "name": "artifact_recorded_docs/screenshots/figma-min-size.png",
+      "pass": true,
+      "detail": "recorded"
+    },
+    {
+      "name": "artifact_exists_bytes_sha256_figma/2705-logo-construction.fig",
+      "pass": true,
+      "detail": "172514 bytes sha256=bc3bc4bbf5c2885abefa90ead7e4ebacd817e90b65e44573f749c7f504da2509"
+    },
+    {
+      "name": "fig_is_valid_zip_with_required_entries",
+      "pass": true,
+      "detail": "['canvas.fig', 'thumbnail.png', 'meta.json', 'images/']"
+    },
+    {
+      "name": "fig_canvas_is_fig_kiwi_binary",
+      "pass": true,
+      "detail": "fig-kiwi 164279 bytes"
+    },
+    {
+      "name": "fig_thumbnail_png_dimensions_positive",
+      "pass": true,
+      "detail": "{'width': 220, 'height': 400, 'bitDepth': 8, 'colorType': 6}"
+    },
+    {
+      "name": "fig_meta_exported_after_plugin_finished",
+      "pass": true,
+      "detail": "2026-12-19T13:23:43.741Z >= 2026-12-19T13:21:26.324Z"
+    },
+    {
+      "name": "fig_meta_document_name_recorded",
+      "pass": true,
+      "detail": "Untitled"
+    },
+    {
+      "name": "fig_is_nontrivial_local_copy",
+      "pass": true,
+      "detail": "172514"
+    },
+    {
+      "name": "artifact_exists_bytes_sha256_spec/figma-page-01-logo-construction.pdf",
+      "pass": true,
+      "detail": "345555 bytes sha256=7c9f7bfc696fa1001e1c2579791cef01edf50b6aa65f50b1c67287c490251926"
+    },
+    {
+      "name": "pdf_is_pdf_header",
+      "pass": true,
+      "detail": "b'%PDF-1.7'"
+    },
+    {
+      "name": "pdf_exported_three_pages",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "pdf_metadata_identifies_figma",
+      "pass": true,
+      "detail": "{'title': 'Untitled', 'creator': 'Figma', 'producer': 'Figma', 'creationDate': 'D:20261219132523Z'}"
+    },
+    {
+      "name": "pdf_page_01_has_labels_and_cjk_text",
+      "pass": true,
+      "detail": "missing=[] cjk=43"
+    },
+    {
+      "name": "pdf_page_02_has_labels_and_cjk_text",
+      "pass": true,
+      "detail": "missing=[] cjk=24"
+    },
+    {
+      "name": "pdf_page_03_has_labels_and_cjk_text",
+      "pass": true,
+      "detail": "missing=[] cjk=60"
+    },
+    {
+      "name": "pdf_text_has_no_render_errors",
+      "pass": true,
+      "detail": "no undefined/NaN/object text"
+    },
+    {
+      "name": "record_lists_four_required_screenshots",
+      "pass": true,
+      "detail": "['docs/screenshots/figma-page-01-overview.png', 'docs/screenshots/figma-master-component.png', 'docs/screenshots/figma-instance-reference.png', 'docs/screenshots/figma-min-size.png']"
+    },
+    {
+      "name": "artifact_exists_bytes_sha256_docs/screenshots/figma-page-01-overview.png",
+      "pass": true,
+      "detail": "344035 bytes sha256=e114f7d08681cc85400002be4ae48fdee20a4261a15eecb8446733719fae1c06"
+    },
+    {
+      "name": "screenshot_is_full_png_docs/screenshots/figma-page-01-overview.png",
+      "pass": true,
+      "detail": "2560x1440 bitDepth=8 colorType=2"
+    },
+    {
+      "name": "artifact_exists_bytes_sha256_docs/screenshots/figma-master-component.png",
+      "pass": true,
+      "detail": "360208 bytes sha256=e6d0f5260f349f6f39faee132ac6c5551431cdb11534c7a6e38a7403fd88eb67"
+    },
+    {
+      "name": "screenshot_is_full_png_docs/screenshots/figma-master-component.png",
+      "pass": true,
+      "detail": "2560x1440 bitDepth=8 colorType=2"
+    },
+    {
+      "name": "artifact_exists_bytes_sha256_docs/screenshots/figma-instance-reference.png",
+      "pass": true,
+      "detail": "374776 bytes sha256=cc2329e8f2d8f6e0f10460e25ffa71744f22f624bc1445aa3b6c55c6ee66ab1e"
+    },
+    {
+      "name": "screenshot_is_full_png_docs/screenshots/figma-instance-reference.png",
+      "pass": true,
+      "detail": "2560x1440 bitDepth=8 colorType=2"
+    },
+    {
+      "name": "artifact_exists_bytes_sha256_docs/screenshots/figma-min-size.png",
+      "pass": true,
+      "detail": "355336 bytes sha256=0d0551365ac071aa0810d5c03b100a1317005afe2d4458f0aea14f8ac9444e7b"
+    },
+    {
+      "name": "screenshot_is_full_png_docs/screenshots/figma-min-size.png",
+      "pass": true,
+      "detail": "2560x1440 bitDepth=8 colorType=2"
+    }
+  ],
+  "facts": {
+    "runtime_report": {
+      "path": "docs/checks/figma-real-run.json",
+      "sha256": "48cdedc68930235be36de224f5cd8a77f3467905edb95a30c326f5ee6dbd93bd",
+      "bytes": 15939,
+      "generatedAt": "2026-12-19T13:21:24.311Z",
+      "finishedAt": "2026-12-19T13:21:26.324Z",
+      "fonts": {
+        "family": "Noto Sans SC",
+        "regular": "Regular",
+        "bold": "Bold",
+        "fallback": false,
+        "attempts": [
+          "Noto Sans SC"
+        ]
+      },
+      "summary": {
+        "specFrameCount": 3,
+        "componentCount": 5,
+        "componentInstanceCount": 5,
+        "annotationCount": 21,
+        "annotationsMatchGeometry": true,
+        "instancesMatchGeometry": true,
+        "frameNames": [
+          "构成网格",
+          "安全空间",
+          "最小尺寸"
+        ],
+        "annotationsByArea": {
+          "neutral": 14,
+          "print": 2,
+          "screen": 5
+        },
+        "annotationsByFrame": {
+          "01": 8,
+          "02": 6,
+          "03": 7
+        },
+        "instancesByFrame": {
+          "01": [
+            "master-combo"
+          ],
+          "02": [
+            "master-combo"
+          ],
+          "03": [
+            "small-16",
+            "small-24",
+            "small-32"
+          ]
+        }
+      }
+    },
+    "plugin": {
+      "manifest": "figma/plugin/manifest.json",
+      "manifest_sha256": "0b687b7779203cc2fd2142e2869705c9d91711e4651ea965d4ba6b5694c89d10",
+      "code": "figma/plugin/code.js",
+      "code_sha256": "12699fa3933ea6c8f3e4451214d89e231e50c8758eea2847d63910f539f478ba",
+      "code_bytes": 65769
+    },
+    "fig": {
+      "entries": [
+        "canvas.fig",
+        "thumbnail.png",
+        "meta.json",
+        "images/"
+      ],
+      "crc_ok": true,
+      "canvas_bytes": 164279,
+      "canvas_magic": "fig-kiwi",
+      "meta": {
+        "client_meta": {
+          "background_color": {
+            "r": 0.9333333373069763,
+            "g": 0.9450980424880981,
+            "b": 0.95686274766922,
+            "a": 1
+          },
+          "thumbnail_size": {
+            "width": 220,
+            "height": 400
+          },
+          "render_coordinates": {
+            "x": 40,
+            "y": 40,
+            "width": 1200,
+            "height": 2180
+          }
+        },
+        "file_name": "Untitled",
+        "developer_related_links": [],
+        "exported_at": "2026-12-19T13:23:43.741Z"
+      },
+      "thumbnail": {
+        "width": 220,
+        "height": 400,
+        "bitDepth": 8,
+        "colorType": 6
+      }
+    },
+    "pdf": {
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Untitled",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Figma",
+        "producer": "Figma",
+        "creationDate": "D:20261219132523Z",
+        "modDate": "D:20261219132523Z",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": 3,
+      "cjk_per_page": [
+        43,
+        24,
+        60
+      ],
+      "chars_per_page": [
+        156,
+        84,
+        147
+      ],
+      "page_text": [
+        "01 构成网格\nConstruction grid · X = 标志图形高度\n1X\n0.35X\n0.42X\n0.24X\n0.12X\n4.01X\n1.07X\n0X\n对齐：字标左缘 = 图形右缘 + 0.35X（偏差 0X）；水平中线 = 0.5X 高度\n网格单元 0.5X，全部参考线落在 X 的 0.5 倍数上\n",
+        "02 安全空间\nClear space · 四周最小留白 0.5X\n0.5X\n0.5X\n0.5X\n0.5X\n1X\n5.01X\n留白以标志外接框为基准，四边各 0.5X\n",
+        "03 最小尺寸\nMinimum size · 印刷 mm / 屏幕 px\n版式\n媒介\n最小宽度\n组合版\n印刷\n28 mm\n纯图形版\n印刷\n10 mm\n组合版\n屏幕\n96 px\n纯图形版\n屏幕\n24 px\n低于最小尺寸仅允许使用纯图形版\n小尺寸版 5 倍放大\n16 px\n24 px\n32 px\n"
+      ]
+    },
+    "screenshots": {
+      "docs/screenshots/figma-page-01-overview.png": {
+        "sha256": "e114f7d08681cc85400002be4ae48fdee20a4261a15eecb8446733719fae1c06",
+        "bytes": 344035,
+        "width": 2560,
+        "height": 1440,
+        "bitDepth": 8,
+        "colorType": 2
+      },
+      "docs/screenshots/figma-master-component.png": {
+        "sha256": "e6d0f5260f349f6f39faee132ac6c5551431cdb11534c7a6e38a7403fd88eb67",
+        "bytes": 360208,
+        "width": 2560,
+        "height": 1440,
+        "bitDepth": 8,
+        "colorType": 2
+      },
+      "docs/screenshots/figma-instance-reference.png": {
+        "sha256": "cc2329e8f2d8f6e0f10460e25ffa71744f22f624bc1445aa3b6c55c6ee66ab1e",
+        "bytes": 374776,
+        "width": 2560,
+        "height": 1440,
+        "bitDepth": 8,
+        "colorType": 2
+      },
+      "docs/screenshots/figma-min-size.png": {
+        "sha256": "0d0551365ac071aa0810d5c03b100a1317005afe2d4458f0aea14f8ac9444e7b",
+        "bytes": 355336,
+        "width": 2560,
+        "height": 1440,
+        "bitDepth": 8,
+        "colorType": 2
+      }
+    }
+  },
+  "limitations": [
+    "This script does not start or automate Figma; artifacts were produced by the operator in Figma Desktop.",
+    "The .fig canvas.fig is validated as a fig-kiwi binary inside a valid Figma ZIP; its private binary schema is not decoded here. Structure is asserted by the raw run report copied from inside Figma and cross-checked against geometry.json.",
+    "Screenshots are hash/size/PNG-header verified; their visible content is attributed in the operator record and can be reviewed by opening the files.",
+    "The pre-existing spec/construct.pdf is the build.py vector reference and is not this Figma page export."
+  ]
+}
